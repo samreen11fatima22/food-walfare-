@@ -1,0 +1,28 @@
+/* Stories page only. Shared styles are in style.css */
+.stories-hero {
+  display: grid;
+  align-items: end;
+  min-height: 55vh;
+  min-height: 55svh;
+  padding-block: 4rem;
+  color: var(--white);
+  background: linear-gradient(to top, rgb(7 28 50 / .92), rgb(7 28 50 / .2)), url("images/s7.jpg") 72% center / cover, var(--navy);
+}
+.stories-hero h1 { font: 700 clamp(2.75rem, 1.6rem + 5.5vw, 6rem)/1.08 var(--font-head); }
+.stories-hero p { font-size: clamp(1.2rem, 1rem + 1vw, 1.75rem); }
+
+.stories { display: grid; gap: 3rem; max-width: 28rem; margin-inline: auto; align-items: start; }
+.stories li { scroll-margin-top: 6rem; }
+.stories img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1rem; }
+.stories h3 { margin-block: 1.25rem .25rem; font: 700 1.75rem/1.25 var(--font-head); color: var(--navy); }
+.stories details { margin-top: 1rem; padding-top: .75rem; border-top: 1px solid #c5d9e8; }
+.stories summary { cursor: pointer; font-weight: 700; color: var(--blue); padding-block: .35rem; }
+
+.gallery--even { grid-auto-rows: auto; }
+.gallery--even li { aspect-ratio: 4 / 3; }
+
+.kindness { padding-block: clamp(4rem, 10vw, 7rem); background: var(--navy); color: var(--white); text-align: center; }
+.kindness p { margin-bottom: 2rem; font: 600 clamp(2.25rem, 1.4rem + 3.5vw, 4rem)/1.2 var(--font-head); text-wrap: balance; }
+
+@media (min-width: 52rem) { .stories { grid-template-columns: repeat(3, 1fr); gap: 2rem; max-width: none; } }
+@media (min-width: 62rem) { .gallery--even { grid-template-columns: repeat(3, 1fr); } }

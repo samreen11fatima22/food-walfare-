@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donate | Eata.hope</title>
+  <meta name="description" content="Donate to Eata.hope and help share food with families in need.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/donate.css">
+    <link rel="stylesheet" href="css/get-involved.css">
+    <link rel="stylesheet" href="css/programs.css">
+  <link rel="stylesheet" href="css/stories.css">
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <ul class="topbar__contact">
+        <li><a href="mailto:hello@eata.hope"><i class="fa-solid fa-envelope" aria-hidden="true"></i> hello@eata.hope</a></li>
+        <li class="topbar__phone"><a href="tel:+920000000000"><i class="fa-solid fa-phone" aria-hidden="true"></i> +92 000 0000000</a></li>
+      </ul>
+      <ul class="topbar__social">
+        <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+        <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+        <li><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+        <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="index.html">
+        <i class="fa-solid fa-bowl-food" aria-hidden="true"></i>
+        <span>Eata<b>.</b>hope</span>
+      </a>
+
+      <!-- CSS-only mobile menu -->
+      <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-label="Open or close menu">
+      <label for="nav-toggle" class="nav__button" aria-hidden="true">
+        <i class="fa-solid fa-bars"></i>
+        <i class="fa-solid fa-xmark"></i>
+      </label>
+
+      <div class="nav__menu">
+        <ul class="nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="stories.html">Stories</a></li>
+          <li><a href="donate.html">Get Involved</a></li>
+        </ul>
+        <a class="btn btn--primary" href="donate.html" aria-current="page">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i> Donate
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="donate-hero">
+      <div class="container" data-aos="fade-up">
+        <h1>Donate</h1>
+        <p>Your support helps us provide food and build a kinder community.</p>
+      </div>
+    </section>
+
+    <section class="section section--sky" aria-labelledby="form-title">
+      <div class="container donate">
+        <form class="donate__form" action="#" method="post" data-aos="fade-up">
+          <h2 id="form-title">Make a pledge</h2>
+
+          <fieldset>
+            <legend>How often?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="frequency" value="once" checked><span>One time</span></label>
+              <label class="choice"><input type="radio" name="frequency" value="monthly"><span>Monthly</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Choose an amount</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="amount" value="500"><span>Rs 500</span></label>
+              <label class="choice"><input type="radio" name="amount" value="1000" checked><span>Rs 1,000</span></label>
+              <label class="choice"><input type="radio" name="amount" value="2500"><span>Rs 2,500</span></label>
+              <label class="choice"><input type="radio" name="amount" value="5000"><span>Rs 5,000</span></label>
+              <label class="choice"><input type="radio" name="amount" value="10000"><span>Rs 10,000</span></label>
+              <label class="choice"><input type="radio" name="amount" value="other"><span>Other</span></label>
+            </div>
+            <label class="field field--other">Your amount (Rs)
+              <input type="number" name="custom_amount" min="100" inputmode="numeric">
+            </label>
+          </fieldset>
+
+          <label class="field">Full name <input type="text" name="name" autocomplete="name" required></label>
+          <label class="field">Email <input type="email" name="email" autocomplete="email" required></label>
+          <label class="field">Phone (optional) <input type="tel" name="phone" autocomplete="tel"></label>
+
+          <button class="btn btn--primary" type="submit"><i class="fa-solid fa-heart" aria-hidden="true"></i> Send pledge</button>
+        </form>
+
+        <aside class="donate__side" data-aos="fade-up" data-aos-delay="150">
+          <h2>Bank transfer</h2>
+          <dl>
+            <dt>Bank</dt><dd>Add bank name</dd>
+            <dt>Account title</dt><dd>Add account title</dd>
+            <dt>IBAN</dt><dd>Add IBAN</dd>
+          </dl>
+          <p>After sending, email your receipt to <a href="mailto:hello@eata.hope">hello@eata.hope</a>.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo" href="index.html"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i><span>Eata<b>.</b>hope</span></a>
+        <p>Share food. Spread hope. Build a kinder community.</p>
+        <ul class="footer__social">
+          <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+          <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+          <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <nav class="footer__col" aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="stories.html">Stories & Gallery</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Programs">
+        <h2>Programs</h2>
+        <ul>
+          <li><a href="programs.html#food">Food Support</a></li>
+          <li><a href="programs.html#welfare">Welfare Programs</a></li>
+          <li><a href="programs.html#care">Community Care</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Get Involved">
+        <h2>Get Involved</h2>
+        <ul>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="contact.html#volunteer">Volunteer</a></li>
+          <li><a href="contact.html#partner">Partner With Us</a></li>
+          <li><a href="contact.html#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="container footer__bottom">&copy; 2026 Eata.hope. Together for a better tomorrow.</p>
+  </footer>
+
+  <!-- AOS needs these two lines to run -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>AOS.init({ once: true, duration: 800 });</script>
+</body>
+</html>

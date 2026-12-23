@@ -1,0 +1,43 @@
+/* Donate page only. Shared styles are in style.css */
+.donate-hero {
+  padding-block: clamp(5rem, 12vw, 9rem);
+  color: var(--white);
+  background: linear-gradient(to right, rgb(7 28 50 / .92), rgb(7 28 50 / .4)), url("images/donate-hero.svg") 70% center / cover, var(--navy);
+}
+.donate-hero h1 { font: 700 clamp(3rem, 2rem + 5vw, 5.5rem)/1.1 var(--font-head); }
+.donate-hero p { max-width: 28rem; font-size: clamp(1.125rem, 1rem + .6vw, 1.5rem); }
+
+.donate { display: grid; gap: 1.5rem; align-items: start; }
+.donate__form, .donate__side { min-width: 0; padding: clamp(1.25rem, 4vw, 2.5rem); border-radius: 1rem; }
+.donate__form { display: grid; gap: 1.25rem; background: var(--white); }
+.donate h2 { font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem); }
+
+fieldset { min-width: 0; border: 0; }
+legend, .field { font-weight: 700; color: var(--navy); }
+legend { margin-bottom: .6rem; }
+.choices { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+.choice { position: relative; }
+.choice input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.choice span { display: grid; place-items: center; min-height: 3.25rem; border: 2px solid #c5d9e8; border-radius: .75rem; font-weight: 700; pointer-events: none; }
+.choice input:checked + span { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.choice input:focus-visible + span { outline: 3px solid #5aa9e6; outline-offset: 3px; }
+
+.field { display: grid; gap: .35rem; }
+.field input { width: 100%; min-height: 3.25rem; padding: .75rem 1rem; font: 400 1rem var(--font-body); border: 1px solid #9fb8cc; border-radius: .6rem; }
+
+/* "Your amount" box shows only when "Other" is selected */
+@supports selector(:has(*)) {
+  .field--other { display: none; }
+  fieldset:has(input[value="other"]:checked) .field--other { display: grid; }
+}
+.field--other { margin-top: 1rem; }
+
+.donate__side { background: var(--navy); color: var(--white); }
+.donate .donate__side h2 { color: var(--white); }
+.donate__side dt { margin-top: 1rem; opacity: .75; }
+.donate__side dd { font-size: 1.2rem; font-weight: 700; overflow-wrap: anywhere; }
+.donate__side p { margin-top: 1.5rem; }
+.donate__side a { text-decoration: underline; overflow-wrap: anywhere; }
+
+@media (min-width: 36rem) { .choices { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 62rem) { .donate { grid-template-columns: 1.6fr 1fr; gap: 2rem; } }

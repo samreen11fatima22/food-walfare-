@@ -1,0 +1,36 @@
+/* About page only. Shared styles are in style.css */
+.about-hero {
+  display: grid;
+  align-items: end;
+  min-height: 60vh;
+  min-height: 60svh;
+  padding-block: 4rem;
+  color: var(--white);
+  background: linear-gradient(to top, rgb(7 28 50 / .92), rgb(7 28 50 / .2)), url("images/g7.jpg") 72% center / cover, var(--navy);
+}
+.about-hero h1 { font: 700 clamp(3.25rem, 2rem + 6vw, 6.5rem)/1.05 var(--font-head); }
+.about-hero p { font-size: clamp(1.2rem, 1rem + 1vw, 1.75rem); }
+
+.story { padding-block: clamp(3.5rem, 9vw, 7rem); }
+.story--sky { background: var(--sky); }
+.story__grid { display: grid; gap: 2.5rem; align-items: center; }
+/* Arch-shaped photos: the signature of this page */
+.story__img { display: block; width: 100%; max-width: 26rem; height: auto; aspect-ratio: 4 / 5; object-fit: cover; margin-inline: auto; border-radius: 30rem 30rem 1rem 1rem; }
+.story h2 { font: 700 clamp(2.5rem, 1.5rem + 4vw, 4.25rem)/1.1 var(--font-head); color: var(--navy); }
+.story p { max-width: 32rem; margin-block: 1.25rem 2rem; font-size: clamp(1.15rem, 1rem + .7vw, 1.5rem); }
+
+.quote { padding-block: clamp(4rem, 10vw, 7rem); background: var(--navy); color: var(--white); text-align: center; }
+.quote p { max-width: 50rem; font: 600 clamp(2rem, 1.2rem + 3.5vw, 3.75rem)/1.25 var(--font-head); text-wrap: balance; }
+
+.values { display: grid; gap: 2.5rem 2rem; text-align: center; }
+.values li { padding-top: 2rem; border-top: 1px solid #c5d9e8; }
+.values i { font-size: 2.25rem; color: var(--leaf); }
+.values h3 { margin-block: 1rem .5rem; font: 700 1.6rem var(--font-head); color: var(--navy); }
+.values p { max-width: 18rem; margin-inline: auto; }
+
+@media (min-width: 40rem) { .values { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 62rem) {
+  .story__grid { grid-template-columns: 1fr 1fr; gap: 6rem; }
+  .story--flip .story__img { order: 2; }
+  .values { grid-template-columns: repeat(4, 1fr); }
+}

@@ -1,0 +1,33 @@
+/* Get Involved page only. Shared styles are in style.css */
+.involved-hero {
+  display: grid;
+  align-items: end;
+  min-height: 55vh;
+  min-height: 55svh;
+  padding-block: 4rem;
+  color: var(--white);
+  background: linear-gradient(to top, rgb(7 28 50 / .92), rgb(7 28 50 / .2)), url("images/involved-hero.svg") 72% center / cover, var(--navy);
+}
+.involved-hero h1 { font: 700 clamp(3rem, 2rem + 5.5vw, 6rem)/1.08 var(--font-head); }
+.involved-hero p { font-size: clamp(1.2rem, 1rem + 1vw, 1.75rem); }
+
+.ways { display: grid; gap: 3rem; text-align: center; }
+.ways li { display: flex; flex-direction: column; align-items: center; gap: 1rem; scroll-margin-top: 6rem; }
+.ways i { font-size: 3.5rem; color: var(--blue); }
+.ways h2 { font-size: clamp(1.75rem, 1.5rem + 1vw, 2.25rem); }
+.ways p { max-width: 22rem; }
+.ways .btn { margin-top: auto; }
+
+.contact { scroll-margin-top: 4.5rem; }
+.contact__grid { display: grid; gap: 2rem; }
+.contact img { display: none; width: 100%; height: 100%; object-fit: cover; border-radius: 1rem; }
+.contact form { display: grid; gap: 1.1rem; min-width: 0; padding: clamp(1.25rem, 4vw, 2.5rem); background: var(--white); border-radius: 1rem; }
+.contact label { display: grid; gap: .35rem; font-weight: 700; color: var(--navy); }
+.contact input, .contact select, .contact textarea { width: 100%; min-height: 3.25rem; padding: .75rem 1rem; font: 400 1rem var(--font-body); color: var(--text); background: var(--white); border: 1px solid #9fb8cc; border-radius: .6rem; }
+.contact textarea { resize: vertical; }
+
+@media (min-width: 52rem) { .ways { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
+@media (min-width: 62rem) {
+  .contact__grid { grid-template-columns: 1fr 1.3fr; }
+  .contact img { display: block; min-height: 0; }
+}
